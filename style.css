@@ -1,0 +1,86 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Georgia', serif;
+}
+
+body {
+  background-color: #f3e7c8;
+  color: #5a4825;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #d7b97d;
+  padding: 15px 60px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 14px;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* Effet du trait blanc sous les liens */
+.nav-links li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background-color: white;
+  transition: width 0.3s ease;
+}
+
+.nav-links li a:hover::after {
+  width: 100%;
+}
+
+/* SECTION PRINCIPALE */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 80px;
+  gap: 50px;
+}
+
+.photo img {
+  width: 425px;
+  height: auto;
+  border-radius: 10px;
+  padding-right: 100px;
+}
+
+.content {
+  max-width: 400px;
+}
+
+.content h2 {
+  font-family: 'Comic Sans MS', cursive;
+  margin-bottom: 15px;
+}
+
+.content p {
+  line-height: 1.5;
+  font-size: 15px;
+}

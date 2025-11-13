@@ -1,0 +1,142 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Georgia', serif;
+}
+
+body {
+  background-color: #f3e7c8;
+  color: #5a4825;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #d7b97d;
+  padding: 15px 60px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 14px;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* Effet du trait blanc sous les liens */
+.nav-links li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background-color: white;
+  transition: width 0.3s ease;
+}
+
+.nav-links li a:hover::after {
+  width: 100%;
+}
+
+/* --- Section principale --- */
+.about-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 80px 120px;
+    gap: 60px;
+}
+
+.parcours, .competences {
+    width: 45%;
+}
+
+/* --- Ligne de séparation --- */
+.about-section::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 150px;
+    width: 1px;
+    height: 60%;
+    background-color: #5a4826;
+    transform: translateX(-50%);
+}
+
+/* --- Titres --- */
+h2 {
+    font-family: 'Georgia', serif;
+    font-style: italic;
+    font-size: 28px;
+    margin-bottom: 40px;
+}
+
+/* --- Parcours --- */
+.etude {
+    margin-bottom: 35px;
+}
+
+.etude strong {
+    color: #5a4826;
+    font-size: 15px;
+}
+
+.etude span {
+    color: #78833a;
+    font-size: 14px;
+}
+
+.etude em {
+    color: #a68b2a;
+    font-style: normal;
+}
+
+/* --- Compétences --- */
+.competences p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #5a4826;
+}
+
+.competences strong {
+    color: #78833a;
+}
+
+/* --- Responsive design --- */
+@media (max-width: 900px) {
+    .about-section {
+        flex-direction: column;
+        align-items: center;
+        padding: 60px 30px;
+    }
+
+    .about-section::before {
+        display: none;
+    }
+
+    .parcours, .competences {
+        width: 100%;
+        text-align: center;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+}
